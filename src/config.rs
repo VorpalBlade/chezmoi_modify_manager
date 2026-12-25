@@ -152,8 +152,8 @@ pub(crate) fn parse_for_merge(src: &str) -> anyhow::Result<Config<Mutations>> {
                 separator,
             } => {
                 // Set is a transform under the hood, but needs special support
-                // to enable adding lines that don't exist. This is handled inside
-                // the mutations builder.
+                // to enable adding lines that don't exist. This is handled
+                // inside the mutations builder.
                 builder.add_setter(
                     section,
                     key,

@@ -150,7 +150,8 @@ fn filtered_add(
     let file_contents =
         std::fs::read(src_path).context("Failed to load data from file we are adding")?;
 
-    // If we are updating an existing script, run the contents through the filtering
+    // If we are updating an existing script, run the contents through the
+    // filtering
     let mut file_contents = if let Some(sp) = script_path {
         _ = writeln!(
             status_out,
@@ -312,7 +313,8 @@ pub(crate) fn add_file(
         }
     }
 
-    // Finally decide on an action based on source state and the user selected mode.
+    // Finally decide on an action based on source state and the user selected
+    // mode.
     match (situation, mode) {
         (ChezmoiState::NotInChezmoi | ChezmoiState::ExistingNormal { .. }, Mode::Smart) => {
             _ = writeln!(
