@@ -116,6 +116,10 @@ where
             service,
             username,
         } => {
+            ini_merge::keyring::autoselect::ensure_default_store().map_err(|err| {
+                log::error!("Keyring error: {err}");
+                anyhow::anyhow!("Keyring error")
+            })?;
             let password = rpassword::prompt_password("Password: ")?;
             let entry = ini_merge::keyring::Entry::new(&service, &username)?;
             entry.set_password(&password)?;
@@ -126,6 +130,10 @@ where
             service,
             username,
         } => {
+            ini_merge::keyring::autoselect::ensure_default_store().map_err(|err| {
+                log::error!("Keyring error: {err}");
+                anyhow::anyhow!("Keyring error")
+            })?;
             let entry = ini_merge::keyring::Entry::new(&service, &username)?;
             entry.delete_credential()?;
         }
