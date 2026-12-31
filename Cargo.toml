@@ -8,7 +8,7 @@ keywords = ["chezmoi", "config", "configuration", "ini"]
 license = "GPL-3.0-only"
 name = "chezmoi_modify_manager"
 repository = "https://github.com/VorpalBlade/chezmoi_modify_manager"
-rust-version = "1.90.0"
+rust-version = "1.98.0"
 version = "3.7.1"
 
 [features]
