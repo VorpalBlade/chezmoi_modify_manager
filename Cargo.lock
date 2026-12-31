@@ -288,7 +288,7 @@ dependencies = [
 
 [[package]]
 name = "chezmoi_modify_manager"
-version = "3.7.1"
+version = "4.0.0"
 dependencies = [
  "anstream",
  "anstyle",
